@@ -1,7 +1,7 @@
 # Does Topology Add Predictive Value?
 
 **Mesut Ozdag and Zehra Gul Buyukarslan**  
-[Project repository](https://github.com/mesut-ozdag/sc-topology) · [Manuscript](manuscript/main.pdf) · [Dataset sources](tables/dataset_sources.csv)
+[Project repository](https://github.com/mesut-ozdag/sc-topology) · [Dataset sources](tables/dataset_sources.csv)
 
 Replication materials for *Does Topology Add Predictive Value? A Systematic Review and Controlled Empirical Evaluation of Smart Contract Vulnerability Classification*.
 
