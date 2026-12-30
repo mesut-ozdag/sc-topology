@@ -1,0 +1,10 @@
+dataset,files,classes,median_loc
+SmartBugs Curated,143,10.0,28.0
+SolidiFI,350,7.0,270.5
+HoneyBadger,323,8.0,44.0
+Ponzi (Bartoletti),123,1.0,54.0
+SmartBugs Wild,47398,0.0,124.0
+Web3Bugs,492,38.0,
+DeFiHackLabs,950,,
+SWC registry,37,37.0,
+DAppSCAN (labelled bytecode),6327,24.0,

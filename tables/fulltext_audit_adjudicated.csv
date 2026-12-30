@@ -1,0 +1,7 @@
+practice,automatic_hits,confirmed,n,pct,studies
+dedup_mentioned,12,7,50,14.0,R0918;R0987;R1501;R1966;R2031;R2081;R2800
+temporal_split,4,1,50,2.0,R0510
+size_control,6,0,50,0.0,
+statistical_test,6,4,50,8.0,R2346;R2487;R2557;R2800
+mcc_or_auprc,2,2,50,4.0,N1053;R3013
+group_or_project_split,0,0,50,0.0,

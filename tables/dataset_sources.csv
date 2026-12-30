@@ -1,0 +1,13 @@
+dataset,url,commit,commit_date,licence_file
+DAppSCAN,https://github.com/InPlusLab/DAppSCAN,66a56619c44770e05c2db600fa6468115ff0dcd5,2025-03-25,none found
+DeFiHackLabs,https://github.com/SunWeb3Sec/DeFiHackLabs,df1a64e3b69e147a7493b7300b38b7ca55824e89,2026-12-29,LICENSE
+HoneyBadger,https://github.com/christoftorres/HoneyBadger,ff30c9a1b75a3fdc0f81188234b75d8b22c0df2f,2023-03-07,none found
+SWC-registry,https://github.com/SmartContractSecurity/SWC-registry,1b6227074ecd180b374e4844153afdda0332f979,2024-08-06,LICENSE
+Smart-Contract-Dataset,https://github.com/Messi-Q/Smart-Contract-Dataset,7c152ffae158d2231a668ee6c35dadb1176ae427,2023-08-21,none found
+SolidiFI-benchmark,https://github.com/DependableSystemsLab/SolidiFI-benchmark,72ab2fc54b3f69f86692bbbd327b42659fb73612,2026-11-23,LICENSE
+Web3Bugs,https://github.com/ZhangZhuoSJTU/Web3Bugs,fd8544e84f0d6cea4b4d6a44ee62d8f7623648f4,2025-06-19,LICENSE
+ethereum-ponzi,https://github.com/blockchain-unica/ethereum-ponzi,e083ce720f934e17ea1fe9124b70ea874aa042bf,2020-07-18,LICENSE
+smartbugs-curated,https://github.com/smartbugs/smartbugs-curated,230e649123477eff332742a59a1c7cc6dc286cab,2024-06-16,LICENSE
+smartbugs-results,https://github.com/smartbugs/smartbugs-results,f7b1728df62740f7e043f8f86645ad3a60465793,2020-07-24,none found
+smartbugs-wild,https://github.com/smartbugs/smartbugs-wild,91ec17573d3e0f42cc7d4a6d2883b941901c26e5,2020-06-03,LICENSE
+Ethereum traces,s3://aws-public-blockchain/v1.0/eth/traces/ (AWS Open Data),2018-01-01 to 2018-07-31,,see registry.opendata.aws/aws-public-blockchain

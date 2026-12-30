@@ -1,0 +1,165 @@
+a,b,n
+smart contract,vulnerability detection,163
+blockchain,smart contract,112
+blockchain,vulnerability detection,59
+graph neural network,smart contract,52
+deep learning,smart contract,44
+graph neural network,vulnerability detection,41
+deep learning,vulnerability detection,38
+ethereum,smart contract,37
+blockchain,ethereum,31
+blockchain,deep learning,26
+blockchain,graph neural network,26
+smart contract,static analysis,19
+machine learning,smart contract,19
+control flow graph,smart contract,18
+smart contract,vulnerability,16
+ponzi scheme,smart contract,14
+large language model,smart contract,12
+control flow graph,vulnerability detection,12
+ethereum,graph neural network,11
+blockchain,machine learning,11
+ethereum,vulnerability detection,10
+contrastive learning,smart contract,9
+heterogeneous graphs,smart contract,8
+heterogeneous graphs,vulnerability detection,8
+smart contract,symbolic execution,8
+ethereum,static analysis,8
+bytecode,smart contract,8
+security,smart contract,8
+ethereum,ponzi scheme,7
+large language model,vulnerability detection,7
+feature fusion,smart contract,7
+feature fusion,vulnerability detection,7
+feature extraction,smart contract,7
+blockchain,feature extraction,7
+blockchain,control flow graph,7
+blockchain,vulnerability,7
+blockchain security,smart contract,6
+static analysis,vulnerability detection,6
+smart contract,solidity,6
+blockchain,large language model,6
+smart contract security,vulnerability detection,6
+machine learning,vulnerability detection,6
+blockchain,ponzi scheme,6
+blockchain,static analysis,6
+abstract syntax tree,smart contract,6
+control flow graph,graph neural network,5
+anomaly detection,blockchain,5
+abstract syntax tree,vulnerability detection,5
+blockchain,cryptocurrency,5
+graph neural network,smart contract vulnerability detection,5
+blockchain,security,5
+blockchain security,vulnerability detection,5
+contrastive learning,vulnerability detection,4
+anomaly detection,graph neural network,4
+ethereum,feature extraction,4
+deep learning,graph neural network,4
+graph neural network,smart contract security,4
+anomaly detection,smart contract,4
+bytecode,vulnerability detection,4
+ethereum,security,3
+symbolic execution,vulnerability detection,3
+graph neural network,heterogeneous graphs,3
+deep learning,ethereum,3
+cryptocurrency,feature extraction,3
+large language model,vulnerability,3
+ethereum,solidity,3
+blockchain,contrastive learning,3
+ethereum,large language model,3
+contrastive learning,graph neural network,3
+deep learning,vulnerability,3
+cryptocurrency,smart contract,3
+contrastive learning,ponzi scheme,3
+graph neural network,static analysis,3
+blockchain,symbolic execution,2
+anomaly detection,topological data analysis,2
+ethereum,symbolic execution,2
+feature extraction,machine learning,2
+ethereum,feature fusion,2
+large language model,smart contract security,2
+control flow graph,ethereum,2
+deep learning,ponzi scheme,2
+contrastive learning,ethereum,2
+graph neural network,ponzi scheme,2
+graph neural network,security,2
+bytecode,security,2
+ethereum,machine learning,2
+blockchain security,graph neural network,2
+blockchain,solidity,2
+deep learning,feature extraction,2
+feature extraction,smart contract security,2
+ethereum,vulnerability,2
+security,vulnerability detection,2
+solidity,static analysis,2
+ethereum,topological data analysis,2
+bytecode,ethereum,2
+graph neural network,machine learning,2
+cryptocurrency,graph neural network,2
+ethereum,smart contract security,2
+blockchain security,smart contract security,2
+blockchain security,ethereum,2
+ethereum,heterogeneous graphs,2
+smart contract vulnerability,vulnerability detection,2
+graph neural network,smart contract vulnerability,2
+feature fusion,graph neural network,2
+cryptocurrency,ethereum,2
+blockchain security,large language model,2
+solidity,vulnerability detection,2
+control flow graph,ponzi scheme,2
+contrastive learning,deep learning,2
+abstract syntax tree,symbolic execution,1
+static analysis,symbolic execution,1
+control flow graph,symbolic execution,1
+blockchain,bytecode,1
+control flow graph,machine learning,1
+control flow graph,deep learning,1
+abstract syntax tree,blockchain,1
+graph neural network,solidity,1
+anomaly detection,security,1
+control flow graph,smart contract security,1
+deep learning,feature fusion,1
+control flow graph,vulnerability,1
+anomaly detection,machine learning,1
+graph neural network,large language model,1
+bytecode,control flow graph,1
+large language model,topological data analysis,1
+graph neural network,topological data analysis,1
+cryptocurrency,topological data analysis,1
+anomaly detection,ethereum,1
+feature extraction,feature fusion,1
+anomaly detection,contrastive learning,1
+machine learning,smart contract security,1
+bytecode,graph neural network,1
+vulnerability,vulnerability detection,1
+machine learning,vulnerability,1
+cryptocurrency,feature fusion,1
+blockchain,feature fusion,1
+cryptocurrency,security,1
+feature extraction,security,1
+blockchain,heterogeneous graphs,1
+security,static analysis,1
+control flow graph,smart contract vulnerability detection,1
+blockchain,smart contract security,1
+feature fusion,smart contract vulnerability detection,1
+blockchain security,deep learning,1
+blockchain security,smart contract vulnerability,1
+large language model,ponzi scheme,1
+blockchain,topological data analysis,1
+contrastive learning,topological data analysis,1
+ponzi scheme,static analysis,1
+contrastive learning,static analysis,1
+feature extraction,graph neural network,1
+feature extraction,vulnerability detection,1
+abstract syntax tree,blockchain security,1
+large language model,solidity,1
+solidity,vulnerability,1
+bytecode,machine learning,1
+control flow graph,smart contract vulnerability,1
+abstract syntax tree,smart contract vulnerability,1
+abstract syntax tree,control flow graph,1
+graph neural network,symbolic execution,1
+security,vulnerability,1
+smart contract vulnerability,solidity,1
+deep learning,heterogeneous graphs,1
+contrastive learning,vulnerability,1

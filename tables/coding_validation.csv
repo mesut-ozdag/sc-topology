@@ -1,0 +1,16 @@
+code,positives,precision,recall,TP,pred
+g_AST,4,1.0,1.0,4,4
+g_CFG,10,1.0,1.0,10,10
+g_DFG,8,1.0,0.75,6,6
+g_Call graph,5,1.0,1.0,5,5
+g_Cross-contract graph,6,0.8571428571428571,1.0,6,7
+g_Transaction/account graph,14,1.0,0.8571428571428571,12,12
+m_GNN,21,0.9090909090909091,0.9523809523809523,20,22
+m_Pre-trained/LLM,8,1.0,1.0,8,8
+m_Sequence/CNN/RNN DL,6,0.8,0.6666666666666666,4,5
+m_Classical ML,6,1.0,0.6666666666666666,4,4
+m_Static/symbolic/formal,7,0.75,0.8571428571428571,6,8
+m_Fuzzing/dynamic,3,0.75,1.0,3,4
+v_Reentrancy,5,0.7142857142857143,1.0,5,7
+v_Phishing,7,0.875,1.0,7,8
+v_Ponzi,2,1.0,1.0,2,2

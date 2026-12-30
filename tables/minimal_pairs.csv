@@ -1,0 +1,7 @@
+solc,contract,V,E,beta0,beta1,directed_cycle,sstore_after_call
+0.4.24,reentrant,16,17,1,2,0,1
+0.4.24,patched (CEI),16,17,1,2,0,0
+0.4.24,patched + unrelated loop,25,26,1,2,1,0
+0.8.19,reentrant,47,49,1,3,1,1
+0.8.19,patched (CEI),47,49,1,3,1,0
+0.8.19,patched + unrelated loop,68,76,1,9,1,0
