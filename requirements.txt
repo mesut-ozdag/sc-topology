@@ -1,0 +1,15 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.10.0
+statsmodels==0.15.0
+networkx==3.7
+gudhi==3.13.0
+ripser==0.7.1
+joblib==1.6.0
+pyarrow==27.0.0
+matplotlib==3.11.2
+RapidFuzz==4.0.1
+requests==2.34.2
+xlrd==2.0.2
+lxml==6.1.3

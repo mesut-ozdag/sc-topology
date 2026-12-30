@@ -1,0 +1,12 @@
+\begin{table}[t]\caption{Minimal pairs: a withdrawal function before and after the checks-effects-interactions repair}\label{tab:pairs}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llrrrll@{}}\toprule
+Compiler & Contract & $|V|$ & $|E|$ & $\beta_1$ & Directed cycle & Write after call\\\midrule
+0.4.24 & reentrant & 16 & 17 & 2 & no & yes\\
+0.4.24 & repaired & 16 & 17 & 2 & no & no\\
+0.4.24 & repaired + unrelated loop & 25 & 26 & 2 & yes & no\\
+0.8.19 & reentrant & 47 & 49 & 3 & yes & yes\\
+0.8.19 & repaired & 47 & 49 & 3 & yes & no\\
+0.8.19 & repaired + unrelated loop & 68 & 76 & 9 & yes & no\\
+\botrule\end{tabular*}
+\end{table}

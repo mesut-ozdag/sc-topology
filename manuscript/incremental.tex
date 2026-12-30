@@ -1,0 +1,9 @@
+Table~\ref{tab:incremental} and Fig.~\ref{fig:incremental} summarise nine tasks: seven at the code level and two at the interaction level. Three results stand out.
+
+\emph{Topology is not only size.} Adding T to size alone raises AUC in seven of nine tasks, by up to 0.21 with random forests. In six of them the increase is significant after correction for at least one classifier. The exceptions are the two DAppSCAN tasks, which have the most realistic labels and splits.
+
+\emph{Part of the gain survives ordinary graph statistics.} Over S+G, the increase is significant after correction for SolidiFI with logistic regression and for tool-labelled reentrancy on SmartBugs Wild with both models ($+0.086$ and $+0.094$). For size-matched honeypots the point estimates are positive ($+0.046$ and $+0.067$) but do not survive the correction. For both DAppSCAN tasks they are negative.
+
+\emph{No gain was detected beyond instruction-level or value-flow features.} Across the 18 contrasts for the two classifiers, differences range from @D_MIN@ to @D_MAX@. None reaches significance even before correction. Table~\ref{tab:incremental} shows the random forest estimates. The replication package also reports logistic regression. Where the baseline is strong and the sample large, the intervals are narrow. For the interaction network with random forests, for example, a gain above 0.01 is outside the interval. For Curated and DAppSCAN reentrancy the intervals are wide and leave the question open.
+
+The DAppSCAN result deserves a separate remark. Size alone gives an AUC of 0.777 for reentrancy with random forests, close to the 0.799 of the full baseline. Larger contracts are more likely to carry an audit finding, so a study on such data that omits a size baseline would credit its model with this effect.

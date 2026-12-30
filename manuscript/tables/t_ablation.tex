@@ -1,0 +1,10 @@
+\begin{table}[t]\caption{Filtration ablation with random forests: change in AUC (unadjusted $p$)}\label{tab:ablation}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrr@{}}\toprule
+Task & S+G & + structure-only & + call-distance & S+G+call counts & + call-distance\\\midrule
+Curated: reentrancy & 0.767 & $-0.014$ (0.777) & $+0.070$ (0.203) & 0.776 & $+0.064$ (0.314)\\
+DAppSCAN: reentrancy & 0.795 & $-0.015$ (0.065) & $-0.012$ (0.376) & 0.770 & $+0.005$ (0.771)\\
+SolidiFI: bug type & 0.953 & $+0.014$ (0.005) & $+0.030$ (0.002) & 0.982 & $+0.003$ (0.404)\\
+Honeypot, size-matched & 0.811 & $+0.004$ (0.770) & $+0.049$ (0.006) & 0.864 & $-0.002$ (0.845)\\
+\botrule\end{tabular*}
+\end{table}

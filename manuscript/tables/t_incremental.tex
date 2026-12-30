@@ -1,0 +1,25 @@
+\begin{table}[t]\caption{Incremental value of topological descriptors: change in AUC when they are added to a baseline, and AUC of that baseline (random forest, grouped $5\times5$ cross-validation). S: size; G: graph statistics; X: opcode frequencies (code tasks) or value flow (interaction tasks)}\label{tab:incremental}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrr@{}}\toprule
+Task & Added to S & Added to S+G & Added to S+G+X\\\midrule
+Curated: reentrancy & $+0.193\pm0.111$\phantom{*} & $+0.060\pm0.125$\phantom{*} & $-0.018\pm0.047$\phantom{*}\\
+ \hspace{1em}$n=100$, 17 positive, 100 groups & from 0.615 & from 0.767 & from 0.959\\
+DAppSCAN: reentrancy & $-0.014\pm0.085$\phantom{*} & $-0.029\pm0.022$\phantom{*} & $-0.022\pm0.054$\phantom{*}\\
+ \hspace{1em}$n=600$, 83 positive, 23 groups & from 0.777 & from 0.795 & from 0.799\\
+DAppSCAN: any security SWC & $-0.009\pm0.054$\phantom{*} & $-0.011\pm0.017$\phantom{*} & $-0.006\pm0.019$\phantom{*}\\
+ \hspace{1em}$n=2130$, 264 positive, 131 groups & from 0.709 & from 0.721 & from 0.726\\
+Wild: reentrancy (tool labels) & $+0.184\pm0.030$* & $+0.086\pm0.019$* & $-0.004\pm0.009$\phantom{*}\\
+ \hspace{1em}$n=2466$, 328 positive, 2460 groups & from 0.678 & from 0.777 & from 0.906\\
+SolidiFI: bug type & $+0.209\pm0.067$* & $+0.033\pm0.020$\phantom{*} & $+0.000\pm0.001$\phantom{*}\\
+ \hspace{1em}$n=350$, 7 types, 50 groups & from 0.769 & from 0.953 & from 0.997\\
+Honeypot, size-matched & $+0.186\pm0.056$* & $+0.046\pm0.041$\phantom{*} & $-0.006\pm0.022$\phantom{*}\\
+ \hspace{1em}$n=380$, 95 positive, 380 groups & from 0.652 & from 0.811 & from 0.932\\
+Honeypot vs Wild & $+0.062\pm0.043$\phantom{*} & $+0.017\pm0.038$\phantom{*} & $-0.012\pm0.026$\phantom{*}\\
+ \hspace{1em}$n=2977$, 95 positive, 2973 groups & from 0.802 & from 0.860 & from 0.943\\
+Interaction network, all & $+0.058\pm0.046$\phantom{*} & $+0.023\pm0.027$\phantom{*} & $-0.001\pm0.009$\phantom{*}\\
+ \hspace{1em}$n=3235$, 235 positive, 2168 groups & from 0.794 & from 0.859 & from 0.966\\
+Interaction network, active & $+0.039\pm0.039$\phantom{*} & $+0.004\pm0.019$\phantom{*} & $-0.002\pm0.007$\phantom{*}\\
+ \hspace{1em}$n=1764$, 166 positive, 1355 groups & from 0.817 & from 0.892 & from 0.956\\
+\botrule\end{tabular*}
+\footnotetext{$\pm$: half-width of the corrected 95\% confidence interval. *: $p<0.05$ after Holm correction over all 54 contrasts (all tasks, both classifiers).}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table}[t]\caption{Naive and grouped evaluation (random forest)}\label{tab:leakage}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llrrrrrr@{}}\toprule
+Task & Features & \multicolumn{2}{c}{AUC} & \multicolumn{2}{c}{F1} & \multicolumn{2}{c}{MCC}\\ & & naive & grouped & naive & grouped & naive & grouped\\\midrule
+Curated: reentrancy & S+G+T & 0.928 & 0.827 & 0.72 & 0.42 & 0.70 & 0.41\\
+Curated: reentrancy & S+G+X & 0.983 & 0.959 & 0.84 & 0.63 & 0.83 & 0.63\\
+Curated: reentrancy & S+G+X+T & 0.980 & 0.940 & 0.81 & 0.57 & 0.79 & 0.57\\
+DAppSCAN: any security SWC & S+G+T & 0.823 & 0.709 & 0.44 & 0.12 & 0.43 & 0.09\\
+DAppSCAN: any security SWC & S+G+X & 0.850 & 0.726 & 0.49 & 0.13 & 0.48 & 0.10\\
+DAppSCAN: any security SWC & S+G+X+T & 0.842 & 0.720 & 0.46 & 0.12 & 0.45 & 0.09\\
+Wild: reentrancy (tool labels) & S+G+T & 0.966 & 0.863 & 0.76 & 0.40 & 0.73 & 0.36\\
+Wild: reentrancy (tool labels) & S+G+X & 0.975 & 0.906 & 0.81 & 0.50 & 0.79 & 0.47\\
+Wild: reentrancy (tool labels) & S+G+X+T & 0.974 & 0.903 & 0.81 & 0.50 & 0.79 & 0.47\\
+SolidiFI: bug type & S+G+T & 0.972 & 0.986 & 0.84 & 0.88 & 0.82 & 0.87\\
+SolidiFI: bug type & S+G+X & 0.997 & 0.997 & 0.95 & 0.95 & 0.94 & 0.94\\
+SolidiFI: bug type & S+G+X+T & 0.996 & 0.998 & 0.94 & 0.95 & 0.94 & 0.95\\
+Honeypot vs Wild & S+G+T & 0.980 & 0.878 & 0.88 & 0.57 & 0.87 & 0.58\\
+Honeypot vs Wild & S+G+X & 0.990 & 0.943 & 0.92 & 0.66 & 0.92 & 0.68\\
+Honeypot vs Wild & S+G+X+T & 0.988 & 0.932 & 0.92 & 0.65 & 0.91 & 0.66\\
+Interaction network, all & S+G & 0.896 & 0.859 & 0.53 & 0.43 & 0.50 & 0.40\\
+Interaction network, all & S+G+T & 0.914 & 0.882 & 0.55 & 0.44 & 0.52 & 0.42\\
+Interaction network, all & S+G+X & 0.978 & 0.966 & 0.81 & 0.74 & 0.79 & 0.74\\
+Interaction network, all & S+G+X+T & 0.974 & 0.965 & 0.79 & 0.72 & 0.78 & 0.71\\
+\botrule\end{tabular*}
+\footnotetext{F1 for SolidiFI is macro-averaged over seven bug types. X: opcode frequencies, or value flow for the interaction network.}
+\end{table}

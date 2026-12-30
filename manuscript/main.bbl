@@ -1,0 +1,662 @@
+\begin{thebibliography}{117}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\providecommand{\eprint}[2][]{\url{#2}}
+ \bibcommenthead
+
+\bibitem[{Abay et~al(2019)Abay, Akçora, Gel, Kantarcıoğlu, Islambekov, Tian,
+  and Thuraisingham}]{R0136}
+Abay NC, Akçora CG, Gel YR, et~al (2019) {ChainNet: Learning on Blockchain
+  Graphs with Topological Features}. In: Proceedings of the IEEE International
+  Conference on Data Mining (ICDM), pp 946--951, \doi{10.1109/icdm.2019.00105}
+
+\bibitem[{Abdelaziz and Hobor(2023)}]{R0987}
+Abdelaziz T, Hobor A (2023) {Schooling to Exploit Foolish Contracts}. In:
+  International Conference on Blockchain Computing and Applications (BCCA), pp
+  388--395, \doi{10.1109/bcca58897.2023.10338924}
+
+\bibitem[{Aktas et~al(2019)Aktas, Akbas, and Fatmaoui}]{aktas}
+Aktas ME, Akbas E, Fatmaoui AE (2019) {Persistence homology of networks:
+  methods and applications}. Applied Network Science 4(1):61.
+  \doi{10.1007/s41109-019-0179-3}
+
+\bibitem[{Akçora et~al(2020)Akçora, Li, Gel, and Kantarcıoğlu}]{R0219}
+Akçora CG, Li Y, Gel YR, et~al (2020) {BitcoinHeist: Topological Data Analysis
+  for Ransomware Prediction on the Bitcoin Blockchain}. In: International Joint
+  Conference on Artificial Intelligence, pp 4439--4445,
+  \doi{10.24963/ijcai.2020/612}
+
+\bibitem[{Allamanis(2019)}]{allamanis}
+Allamanis M (2019) {The adverse effects of code duplication in machine learning
+  models of code}. In: Proceedings of the 2019 ACM SIGPLAN International
+  Symposium on New Ideas, New Paradigms, and Reflections on Programming and
+  Software, pp 143--153, \doi{10.1145/3359591.3359735}
+
+\bibitem[{{Amazon Web Services}(2026)}]{awsopen}
+{Amazon Web Services} (2026) {AWS Public Blockchain Data}. Registry of Open
+  Data on AWS, \url{https://registry.opendata.aws/aws-public-blockchain/}
+
+\bibitem[{Aufiero et~al(2024)Aufiero, Ibba, Bartolucci, Destefanis, Neykova,
+  and Ortu}]{R1237}
+Aufiero S, Ibba G, Bartolucci S, et~al (2024) {DApps ecosystems: mapping the
+  network structure of smart contract interactions}. EPJ Data Science 13(1):60.
+  \doi{10.1140/epjds/s13688-024-00497-8}
+
+\bibitem[{Bartoletti et~al(2020)Bartoletti, Carta, Cimoli, and
+  Saia}]{ponzidata}
+Bartoletti M, Carta S, Cimoli T, et~al (2020) {Dissecting Ponzi schemes on
+  Ethereum: Identification, analysis, and impact}. Future Generation Computer
+  Systems 102:259--277. \doi{10.1016/j.future.2019.08.014}
+
+\bibitem[{Bauer(2021)}]{ripser}
+Bauer U (2021) {Ripser: efficient computation of Vietoris–Rips persistence
+  barcodes}. Journal of Applied and Computational Topology 5(3):391--423.
+  \doi{10.1007/s41468-021-00071-5}
+
+\bibitem[{Breiman(2001)}]{breiman}
+Breiman L (2001) {Random Forests}. Machine Learning 45(1):5--32.
+  \doi{10.1023/a:1010933404324}
+
+\bibitem[{Broder(1997)}]{broder}
+Broder A (1997) {On the resemblance and containment of documents}. In:
+  Proceedings. Compression and Complexity of SEQUENCES 1997 (Cat.
+  No.97TB100171), pp 21--29, \doi{10.1109/sequen.1997.666900}
+
+\bibitem[{Carlsson(2009)}]{carlsson}
+Carlsson G (2009) {Topology and data}. Bulletin of the American Mathematical
+  Society 46(2):255--308. \doi{10.1090/s0273-0979-09-01249-x}
+
+\bibitem[{Chatterjee et~al(2019)Chatterjee, Goharshady, and Goharshady}]{R0171}
+Chatterjee K, Goharshady AK, Goharshady EK (2019) {The treewidth of smart
+  contracts}. In: ACM Symposium on Applied Computing, pp 400--408,
+  \doi{10.1145/3297280.3297322}
+
+\bibitem[{Chen et~al(2020{\natexlab{a}})Chen, Pendleton, Njilla, and
+  Xu}]{R0345}
+Chen H, Pendleton M, Njilla L, et~al (2020{\natexlab{a}}) {A Survey on Ethereum
+  Systems Security: Vulnerabilities, Attacks, and Defenses}. ACM Computing
+  Surveys 53(3):1--43. \doi{10.1145/3391195}
+
+\bibitem[{Chen et~al(2020{\natexlab{b}})Chen, Peng, Liu, Li, Xie, and
+  Zheng}]{N0113}
+Chen L, Peng J, Liu Y, et~al (2020{\natexlab{b}}) {Phishing Scams Detection in
+  Ethereum Transaction Network}. ACM Transactions on Internet Technology
+  21(1):1--16. \doi{10.1145/3398071}
+
+\bibitem[{Chen et~al(2019)Chen, Zhang, Li, Zhang, Luo, Wang, Hu, Xiao, Wang,
+  and Huang}]{R0095}
+Chen T, Zhang X, Li Z, et~al (2019) {A Large-Scale Empirical Study on Control
+  Flow Identification of Smart Contracts}. In: Proceedings of the ... ACM-IEEE
+  International Symposium on Empirical Software Engineering and
+  Measurement/International Symposium on Empirical Software Engineering and
+  Measurement, pp 1--11, \doi{10.1109/esem.2019.8870156}
+
+\bibitem[{Chen et~al(2021)Chen, Segovia-Dominguez, and Gel}]{R0510}
+Chen Y, Segovia-Dominguez I, Gel Y (2021) {Z-GCNETs: Time Zigzags at Graph
+  Convolutional Networks for Time Series Forecasting}. Proceedings of Machine
+  Learning Research, \doi{10.48550/arxiv.2105.04100}
+
+\bibitem[{Chen et~al(2025)Chen, Zhang, Chan, Chu, and Lord}]{R2782}
+Chen Y, Zhang Y, Chan S, et~al (2025) {Multilayer topology-aware graph
+  contrastive learning for fraud detection in the Ethereum transaction
+  network}. Journal of the Royal Statistical Society Series A (Statistics in
+  Society) 189(2):703--722. \doi{10.1093/jrsssa/qnaf135}
+
+\bibitem[{Chen et~al(2026)Chen, Zhou, Liu, Long, and Lü}]{R2608}
+Chen Z, Zhou F, Liu B, et~al (2026) {EPSD-HOT: Ethereum Phishing Scam Detection
+  by Higher-Order Topology}. IEEE Transactions on Information Forensics and
+  Security 21:4235--4247. \doi{10.1109/tifs.2026.3683272}
+
+\bibitem[{Chikkala and Ramana(2026)}]{R2321}
+Chikkala VVSRH, Ramana KV (2026) {An Enhanced Deep Learning Framework for Smart
+  Contract Vulnerability Detection in Ethereum Blockchain}. International
+  Journal of Innovative Research in Engineering 7(4):180--192.
+  \doi{10.59256/ijire.20260704020}
+
+\bibitem[{Chu et~al(2023)Chu, Zhang, Dong, Xiao, Ji, and Li}]{R0787}
+Chu H, Zhang P, Dong H, et~al (2023) {A survey on smart contract
+  vulnerabilities: Data sources, detection and repair}. Information and
+  Software Technology 159:107221--107221. \doi{10.1016/j.infsof.2023.107221}
+
+\bibitem[{Cohen-Steiner et~al(2006)Cohen-Steiner, Edelsbrunner, and
+  Harer}]{stability}
+Cohen-Steiner D, Edelsbrunner H, Harer J (2006) {Stability of Persistence
+  Diagrams}. Discrete \& Computational Geometry 37(1):103--120.
+  \doi{10.1007/s00454-006-1276-5}
+
+\bibitem[{Cohen-Steiner et~al(2008)Cohen-Steiner, Edelsbrunner, and
+  Harer}]{extpers}
+Cohen-Steiner D, Edelsbrunner H, Harer J (2008) {Extending Persistence Using
+  Poincaré and Lefschetz Duality}. Foundations of Computational Mathematics
+  9(1):79--103. \doi{10.1007/s10208-008-9027-z}
+
+\bibitem[{Contro et~al(2021)Contro, Crosara, Ceccato, and Preda}]{R0428}
+Contro F, Crosara M, Ceccato M, et~al (2021) {EtherSolve: Computing an Accurate
+  Control-Flow Graph from Ethereum Bytecode}. In: IEEE International Conference
+  on Program Comprehension (ICPC), pp 127--137,
+  \doi{10.1109/icpc52881.2021.00021}
+
+\bibitem[{Costa and Grbac(2017)}]{R0043}
+Costa JP, Grbac TG (2017) {The Topological Data Analysis of Time Series Failure
+  Data in Software Evolution}. In: ACM/SPEC International Conference on
+  Performance Engineering (ICPE), pp 25--30, \doi{10.1145/3053600.3053604}
+
+\bibitem[{Crisostomo et~al(2025)Crisostomo, Bação, and Lobo}]{R1941}
+Crisostomo J, Bação F, Lobo VJAS (2025) {Machine learning methods for
+  detecting smart contracts vulnerabilities within Ethereum blockchain -- A
+  review}. Expert Systems with Applications 268:126353--126353.
+  \doi{10.1016/j.eswa.2024.126353}
+
+\bibitem[{Dai et~al(2026)Dai, Le, Babar, Pham, and Duy}]{R2800}
+Dai TDM, Le THM, Babar MA, et~al (2026) {ORACAL: A Robust and Explainable
+  Multimodal Framework for Smart Contract Vulnerability Detection with Causal
+  Graph Enrichment}. arXiv, \doi{10.48550/arxiv.2603.28128}
+
+\bibitem[{Dobriţa et~al(2026)Dobriţa, Oprea, and Bârã}]{R2346}
+Dobriţa G, Oprea S, Bârã A (2026) {AttackPathGNN: Cross-function
+  vulnerability detection in smart contracts using state interference graphs
+  and conjunction pooling}. arXiv, \doi{10.48550/arxiv.2606.05986}
+
+\bibitem[{Durieux et~al(2020)Durieux, Ferreira, Abreu, and Cruz}]{durieux}
+Durieux T, Ferreira JF, Abreu R, et~al (2020) {Empirical review of automated
+  analysis tools on 47,587 Ethereum smart contracts}. In: Proceedings of the
+  ACM/IEEE 42nd International Conference on Software Engineering, pp 530--541,
+  \doi{10.1145/3377811.3380364}
+
+\bibitem[{{Edelsbrunner} et~al(2002){Edelsbrunner}, {Letscher}, and
+  {Zomorodian}}]{elz}
+{Edelsbrunner}, {Letscher}, {Zomorodian} (2002) {Topological Persistence and
+  Simplification}. Discrete \& Computational Geometry 28(4):511--533.
+  \doi{10.1007/s00454-002-2885-2}
+
+\bibitem[{Eden(2026{\natexlab{a}})}]{R2507}
+Eden TS (2026{\natexlab{a}}) {Comohological Obstruction Detection in Smart
+  Contract Call Graphs}. Zenodo (CERN European Organization for Nuclear
+  Research), \doi{10.5281/zenodo.18135154}
+
+\bibitem[{Eden(2026{\natexlab{b}})}]{R2684}
+Eden TS (2026{\natexlab{b}}) {Homological Reentrancy Theorem}. Zenodo (CERN
+  European Organization for Nuclear Research), \doi{10.5281/zenodo.18117270}
+
+\bibitem[{El~Emam et~al(2001)El~Emam, Benlarbi, Goel, and Rai}]{elemam}
+El~Emam K, Benlarbi S, Goel N, et~al (2001) {The confounding effect of class
+  size on the validity of object-oriented metrics}. IEEE Transactions on
+  Software Engineering 27(7):630--650. \doi{10.1109/32.935855}
+
+\bibitem[{Elmougy and Liu(2023)}]{N0378}
+Elmougy Y, Liu L (2023) {Demystifying Fraudulent Transactions and Illicit Nodes
+  in the Bitcoin Network for Financial Forensics}. In: ACM SIGKDD Conference on
+  Knowledge Discovery and Data Mining (KDD), pp 3979--3990,
+  \doi{10.1145/3580305.3599803}
+
+\bibitem[{Fan et~al(2022)Fan, Fu, Luo, Xu, Zhang, and Xu}]{R0688}
+Fan S, Fu S, Luo Y, et~al (2022) {Smart Contract Scams Detection with
+  Topological Data Analysis on Account Interaction}. In: ACM International
+  Conference on Information and Knowledge Management (CIKM), pp 468--477,
+  \doi{10.1145/3511808.3557454}
+
+\bibitem[{Fan et~al(2024)Fan, Xu, Fu, Luo, and Xu}]{R1258}
+Fan S, Xu H, Fu S, et~al (2024) {Edge-feature Modeling-based Topological Graph
+  Neural Networks for Phishing Scams Detection on Ethereum}. In: International
+  Workshop on Quality of Service, pp 1--10,
+  \doi{10.1109/iwqos61813.2024.10682857}
+
+\bibitem[{Feng et~al(2024)Feng, Luo, Chen, Qiao, He, Song, Jiang, and
+  Li}]{R1393}
+Feng L, Luo R, Chen T, et~al (2024) {SCVHunter: Smart Contract Vulnerability
+  Detection Based on Heterogeneous Graph Attention Network}. In: ACM/IEEE
+  International Conference on Software Engineering: Companion Proceedings
+  (ICSE-Companion), pp 1--13, \doi{10.1145/3597503.3639213}
+
+\bibitem[{Ferreira et~al(2020)Ferreira, Cruz, Durieux, and Abreu}]{smartbugsfw}
+Ferreira JF, Cruz P, Durieux T, et~al (2020) {SmartBugs}. In: Proceedings of
+  the 35th IEEE/ACM International Conference on Automated Software Engineering,
+  pp 1349--1352, \doi{10.1145/3324884.3415298}
+
+\bibitem[{Frankart et~al(2026)Frankart, Simonetto, Cordy, Papageorgiou, Pocher,
+  and Fridgen}]{N1307}
+Frankart F, Simonetto T, Cordy M, et~al (2026) {The Feature-Space Illusion:
+  Exposing Practical Vulnerabilities in Blockchain GNN Fraud Detection}. In:
+  IEEE Conference on Secure and Trustworthy Machine Learning (SaTML), pp
+  268--283, \doi{10.1109/satml68715.2026.00023}
+
+\bibitem[{Ghaleb and Pattabiraman(2020)}]{solidifi}
+Ghaleb A, Pattabiraman K (2020) {How effective are smart contract analysis
+  tools? evaluating smart contract static analysis tools using bug injection}.
+  In: Proceedings of the 29th ACM SIGSOFT International Symposium on Software
+  Testing and Analysis, pp 415--427, \doi{10.1145/3395363.3397385}
+
+\bibitem[{Haider et~al(2025)Haider, Noreen, and Salman}]{N1053}
+Haider M, Noreen T, Salman M (2025) {Towards Quantum-Ready Blockchain Fraud
+  Detection via Ensemble Graph Neural Networks}. In: International Conference
+  on Blockchain Computing and Applications (BCCA), pp 898--905,
+  \doi{10.1109/bcca66705.2025.11229725}
+
+\bibitem[{He et~al(2020)He, Wu, Wang, Guo, and Jiang}]{heclones}
+He N, Wu L, Wang H, et~al (2020) {Characterizing Code Clones in the Ethereum
+  Smart Contract Ecosystem}. In: Lecture Notes in Computer Science, pp
+  654--675, \doi{10.1007/978-3-030-51280-4_35}
+
+\bibitem[{Hensel et~al(2021)Hensel, Moor, and Rieck}]{hensel}
+Hensel F, Moor M, Rieck B (2021) {A Survey of Topological Machine Learning
+  Methods}. Frontiers in Artificial Intelligence 4:681108.
+  \doi{10.3389/frai.2021.681108}
+
+\bibitem[{Hondi et~al(2026)Hondi, Nwishienyi, Mwaura, Teto, and
+  Ndibwile}]{R2815}
+Hondi BP, Nwishienyi CP, Mwaura CW, et~al (2026) {Pre-Model Representation
+  Failures in GNN-Based Smart Contract Vulnerability Detection}. In: DROPS
+  (Schloss Dagstuhl – Leibniz Center for Informatics), pp 33:1--33:12,
+  \doi{10.4230/lipics.aft.2026.33}
+
+\bibitem[{Hu et~al(2023)Hu, Zhang, Luo, Lu, He, and Liu}]{N0346}
+Hu S, Zhang Z, Luo B, et~al (2023) {BERT4ETH: A Pre-trained Transformer for
+  Ethereum Fraud Detection}. In: International World Wide Web Conference (WWW),
+  pp 2189--2197, \doi{10.1145/3543507.3583345}
+
+\bibitem[{Hu et~al(2024)Hu, Li, Li, and Storhaug}]{R2183}
+Hu T, Li J, Li B, et~al (2024) {Why Smart Contracts Reported as Vulnerable Were
+  Not Exploited?} IEEE Transactions on Dependable and Secure Computing
+  22(3):2579--2596. \doi{10.1109/tdsc.2024.3520554}
+
+\bibitem[{Huang et~al(2026)Huang, Qiu, Jie, Xia, Zhang, Sun, Xie, Liu, and
+  Zheng}]{R2634}
+Huang X, Qiu W, Jie W, et~al (2026) {FlashShield: Detecting Flash Loan Attacks
+  in DeFi Using Hypergraph Neural Network}. IEEE Transactions on Dependable and
+  Secure Computing 23(5):10099--10114. \doi{10.1109/tdsc.2026.3698115}
+
+\bibitem[{Huntsman(2020)}]{huntsman}
+Huntsman S (2020) {Path homology as a stronger analogue of cyclomatic
+  complexity}. arXiv:2003.00944, \doi{10.48550/arXiv.2003.00944}
+
+\bibitem[{Islambekov et~al(2023)Islambekov, Pathirana, Khormali, Akcora, and
+  Smirnova}]{R0750}
+Islambekov U, Pathirana H, Khormali O, et~al (2023) {A fast topological
+  approach for predicting anomalies in time-varying graphs}. arXiv:2305.06523
+
+\bibitem[{Jiang et~al(2026)Jiang, Su, Wang, Liu, and Zhang}]{R2914}
+Jiang J, Su M, Wang J, et~al (2026) {Smart contract vulnerability detection: A
+  comprehensive survey}. Information and Software Technology
+  203:108413--108413. \doi{10.1016/j.infsof.2026.108413}
+
+\bibitem[{Kapoor and Narayanan(2023)}]{kapoor}
+Kapoor S, Narayanan A (2023) {Leakage and the reproducibility crisis in
+  machine-learning-based science}. Patterns 4(9):100804.
+  \doi{10.1016/j.patter.2023.100804}
+
+\bibitem[{Khan and Akçora(2022)}]{R0642}
+Khan A, Akçora CG (2022) {Graph-based Management and Mining of Blockchain
+  Data}. In: ACM International Conference on Information and Knowledge
+  Management (CIKM), pp 5140--5143, \doi{10.1145/3511808.3557502}
+
+\bibitem[{Khormali(2025)}]{R1889}
+Khormali O (2025) {Hierarchical Persistence Velocity for Network Anomaly
+  Detection: Theory and Applications to Cryptocurrency Markets}. arXiv,
+  \doi{10.48550/arxiv.2512.14615}
+
+\bibitem[{Kiffer et~al(2018)Kiffer, Levin, and Mislove}]{R0050}
+Kiffer L, Levin D, Mislove AE (2018) {Analyzing Ethereum's Contract Topology}.
+  In: ACM Internet Measurement Conference (IMC), pp 494--499,
+  \doi{10.1145/3278532.3278575}
+
+\bibitem[{Kondo et~al(2020)Kondo, Oliva, Jiang, Hassan, and Mizuno}]{kondo}
+Kondo M, Oliva GA, Jiang ZM, et~al (2020) {Code cloning in smart contracts: a
+  case study on verified contracts from the Ethereum blockchain platform}.
+  Empirical Software Engineering 25(6):4617--4675.
+  \doi{10.1007/s10664-020-09852-5}
+
+\bibitem[{Kong et~al(2023)Kong, Chen, Wang, Jiang, and Zheng}]{R0877}
+Kong Q, Chen J, Wang Y, et~al (2023) {DeFiTainter: Detecting Price Manipulation
+  Vulnerabilities in DeFi Protocols}. In: ACM SIGSOFT International Symposium
+  on Software Testing and Analysis (ISSTA), pp 1144--1156,
+  \doi{10.1145/3597926.3598124}
+
+\bibitem[{Kumar and Oláh(2026)}]{N1301}
+Kumar RN, Oláh N (2026) {Temporal-Aware Graph Attention Network with XGBoost
+  Ensemble for Blockchain Transaction Fraud Detection}. In: IEEE Conference on
+  Information Technology and Data Science (CITDS), pp 331--334,
+  \doi{10.1109/citds70571.2026.11706874}
+
+\bibitem[{Kushwaha et~al(2022)Kushwaha, Joshi, Singh, Kaur, and Lee}]{R0634}
+Kushwaha SS, Joshi S, Singh D, et~al (2022) {Ethereum Smart Contract Analysis
+  Tools: A Systematic Review}. IEEE Access 10:57037--57062.
+  \doi{10.1109/access.2022.3169902}
+
+\bibitem[{Lee et~al(2026)Lee, Chung, Lee, and Moon}]{R2487}
+Lee U, Chung C, Lee J, et~al (2026) {BugSweeper: Function-Level Detection of
+  Smart Contract Vulnerabilities Using Graph Neural Networks}. In: Proceedings
+  of the AAAI Conference on Artificial Intelligence, pp 570--578,
+  \doi{10.1609/aaai.v40i1.37021}
+
+\bibitem[{Li et~al(2022)Li, Gou, Liu, Hou, Li, and Xiong}]{N0296}
+Li S, Gou G, Liu C, et~al (2022) {TTAGN: Temporal Transaction Aggregation Graph
+  Network for Ethereum Phishing Scams Detection}. In: International World Wide
+  Web Conference (WWW), pp 661--669, \doi{10.1145/3485447.3512226}
+
+\bibitem[{Li et~al(2020)Li, Islambekov, Akçora, Smirnova, Gel, and
+  Kantarcıoğlu}]{R0250}
+Li Y, Islambekov U, Akçora CG, et~al (2020) {Dissecting Ethereum Blockchain
+  Analytics: What We Learn from Topology and Geometry of the Ethereum Graph?}
+  In: Society for Industrial and Applied Mathematics eBooks, pp 523--531,
+  \doi{10.1137/1.9781611976236.59}
+
+\bibitem[{Li et~al(2023)Li, Lu, Zhang, Zhao, Liang, Xue, Li, Zhang, and
+  Gao}]{R1053}
+Li Z, Lu S, Zhang R, et~al (2023) {VulHunter: Hunting Vulnerable Smart
+  Contracts at EVM Bytecode-Level via Multiple Instance Learning}. IEEE
+  Transactions on Software Engineering 49(11):4886--4916.
+  \doi{10.1109/tse.2023.3317209}
+
+\bibitem[{Liang et~al(2024)Liang, Chen, He, Wu, Deng, Du, and Wu}]{R1375}
+Liang R, Chen J, He K, et~al (2024) {PonziGuard: Detecting Ponzi Schemes on
+  Ethereum with Contract Runtime Behavior Graph (CRBG)}. In: ACM/IEEE
+  International Conference on Software Engineering: Companion Proceedings
+  (ICSE-Companion), pp 1--12, \doi{10.1145/3597503.3623318}
+
+\bibitem[{Liao et~al(2022)Liao, Zheng, Chen, and Nan}]{R0700}
+Liao Z, Zheng Z, Chen X, et~al (2022) {SmartDagger: a bytecode-based static
+  analysis approach for detecting cross-contract vulnerability}. In: ACM
+  SIGSOFT International Symposium on Software Testing and Analysis (ISSTA), pp
+  752--764, \doi{10.1145/3533767.3534222}
+
+\bibitem[{Liu et~al(2025)Liu, Chan, Chu, Zhang, and Chen}]{R2179}
+Liu Y, Chan S, Chu J, et~al (2025) {When LLM Meets Simplicial Complex: A Novel
+  Graph Prompt Learning on Ethereum Transaction Networks}. In: Proceedings of
+  the IEEE International Conference on Data Mining (ICDM), pp 1390--1399,
+  \doi{10.1109/icdm65498.2025.00148}
+
+\bibitem[{Liu et~al(2021{\natexlab{a}})Liu, Qian, Wang, Zhu, He, and
+  Ji}]{R0478}
+Liu Z, Qian P, Wang X, et~al (2021{\natexlab{a}}) {Smart Contract Vulnerability
+  Detection: From Pure Neural Network to Interpretable Graph Feature and Expert
+  Pattern Fusion}. In: Proceedings of the Thirtieth International Joint
+  Conference on Artificial Intelligence, pp 2751--2759,
+  \doi{10.24963/ijcai.2021/379}
+
+\bibitem[{Liu et~al(2021{\natexlab{b}})Liu, Qian, Wang, Zhuang, Qiu, and
+  Wang}]{R0862}
+Liu Z, Qian P, Wang X, et~al (2021{\natexlab{b}}) {Combining Graph Neural
+  Networks with Expert Knowledge for Smart Contract Vulnerability Detection}.
+  IEEE Transactions on Knowledge and Data Engineering pp 1--1.
+  \doi{10.1109/tkde.2021.3095196}
+
+\bibitem[{Luu et~al(2016)Luu, Chu, Olickel, Saxena, and Hobor}]{oyente}
+Luu L, Chu DH, Olickel H, et~al (2016) {Making Smart Contracts Smarter}. In:
+  Proceedings of the 2016 ACM SIGSAC Conference on Computer and Communications
+  Security, pp 254--269, \doi{10.1145/2976749.2978309}
+
+\bibitem[{MacDonald et~al(2024)MacDonald, Ruparelia, Rogers, Bovell, and
+  Stone}]{R1159}
+MacDonald K, Ruparelia A, Rogers B, et~al (2024) {Binary Malware Attribution
+  using LLM Embeddings and Topological Data Analysis}. CEUR Workshop
+  Proceedings
+
+\bibitem[{Maria et~al(2014)Maria, Boissonnat, Glisse, and Yvinec}]{gudhi}
+Maria C, Boissonnat JD, Glisse M, et~al (2014) {The Gudhi Library: Simplicial
+  Complexes and Persistent Homology}. In: Lecture Notes in Computer Science, pp
+  167--174, \doi{10.1007/978-3-662-44199-2_28}
+
+\bibitem[{McCabe(1976)}]{mccabe}
+McCabe T (1976) {A Complexity Measure}. IEEE Transactions on Software
+  Engineering SE-2(4):308--320. \doi{10.1109/tse.1976.233837}
+
+\bibitem[{Nadeau and Bengio(2003)}]{nadeau}
+Nadeau C, Bengio Y (2003) {Inference for the Generalization Error}. Machine
+  Learning 52(3):239--281. \doi{10.1023/a:1024068626366}
+
+\bibitem[{Nguyen et~al(2022)Nguyen, Nguyen, Xie, Ahmadi, Kudendo, Doan, and
+  Jiang}]{R0659}
+Nguyen HH, Nguyen NM, Xie C, et~al (2022) {MANDO: Multi-Level Heterogeneous
+  Graph Embeddings for Fine-Grained Detection of Smart Contract
+  Vulnerabilities}. In: IEEE International Conference on Data Science and
+  Advanced Analytics (DSAA), pp 1--10, \doi{10.1109/dsaa54385.2022.10032337}
+
+\bibitem[{Nguyen et~al(2023)Nguyen, Nguyen, Xie, Ahmadi, Kudendo, Doan, and
+  Jiang}]{R0947}
+Nguyen HH, Nguyen NM, Xie C, et~al (2023) {MANDO-HGT: Heterogeneous Graph
+  Transformers for Smart Contract Vulnerability Detection}. In: International
+  Conference on Mining Software Repositories (MSR), pp 334--346,
+  \doi{10.1109/msr59073.2023.00052}
+
+\bibitem[{Nguyen et~al(2026)Nguyen, Vu, Pham, Nguyen, and Tran}]{R3062}
+Nguyen Q, Vu T, Pham M, et~al (2026) {When datasets deceive: Exposing overlap
+  in smart contract vulnerability detection}. ICT Express
+  \doi{10.1016/j.icte.2026.02.002}
+
+\bibitem[{Ofori-Boateng et~al(2021)Ofori-Boateng, Segovia-Domínguez, Akçora,
+  Kantarcioglu, and Gel}]{R0501}
+Ofori-Boateng D, Segovia-Domínguez I, Akçora CG, et~al (2021) {Topological
+  Anomaly Detection in Dynamic Multilayer Blockchain Networks}. In: Lecture
+  Notes in Computer Science, pp 788--804, \doi{10.1007/978-3-030-86486-6_48}
+
+\bibitem[{Ozdag(2025)}]{R1608}
+Ozdag M (2025) {AI-Driven Vulnerability Analysis in Smart Contracts: Trends,
+  Challenges and Future Directions}. International Journal of Artificial
+  Intelligence \& Applications 16(3):65--82. \doi{10.5121/ijaia.2025.16305}
+
+\bibitem[{Page et~al(2021)Page, McKenzie, Bossuyt, Boutron, Hoffmann, Mulrow,
+  Shamseer, Tetzlaff, Akl, Brennan, Chou, Glanville, Grimshaw, Hróbjartsson,
+  Lalu, Li, Loder, Mayo-Wilson, McDonald, McGuinness, Stewart, Thomas, Tricco,
+  Welch, Whiting, and Moher}]{prisma}
+Page MJ, McKenzie JE, Bossuyt PM, et~al (2021) {The PRISMA 2020 statement: an
+  updated guideline for reporting systematic reviews}. BMJ p n71.
+  \doi{10.1136/bmj.n71}
+
+\bibitem[{Panagiotopoulos(2026)}]{greekthesis}
+Panagiotopoulos P (2026) {Topological data analysis on program graphs for
+  vulnerability detection in source code or smart contract}. Diploma thesis (in
+  Greek), University of Patras, \url{https://hdl.handle.net/10889/32832}
+
+\bibitem[{Papillon et~al(2026)Papillon, Bernárdez, Á.B., Montagna, Devaux,
+  Jardin, and Miolane}]{R2751}
+Papillon M, Bernárdez G, Á.B. B, et~al (2026) {Look Before You Lift: Visual
+  and Quantitative Diagnostics for Topological Deep Learning}. Proceedings of
+  Machine Learning Research, \doi{10.48550/arxiv.2608.15388}
+
+\bibitem[{Pasqua et~al(2023)Pasqua, Benini, Contro, Crosara, Preda, and
+  Ceccato}]{R0900}
+Pasqua M, Benini A, Contro F, et~al (2023) {Enhancing Ethereum smart-contracts
+  static analysis by computing a precise Control-Flow Graph of Ethereum
+  bytecode}. Journal of Systems and Software 200:111653--111653.
+  \doi{10.1016/j.jss.2023.111653}
+
+\bibitem[{Petersen et~al(2015)Petersen, Vakkalanka, and Kuzniarz}]{petersen}
+Petersen K, Vakkalanka S, Kuzniarz L (2015) {Guidelines for conducting
+  systematic mapping studies in software engineering: An update}. Information
+  and Software Technology 64:1--18. \doi{10.1016/j.infsof.2015.03.007}
+
+\bibitem[{Qi et~al(2026)Qi, Li, Zhu, Zhang, and Sun}]{R2557}
+Qi M, Li J, Zhu T, et~al (2026) {Detecting Logic Vulnerabilities Across the
+  Contract and Device Layers of Blockchain-Enabled IoT With Multi-Agent
+  Heterogeneous Graph Attention}. arXiv, \doi{10.48550/arxiv.2609.18344}
+
+\bibitem[{Rosa et~al(2026)Rosa, Felber, and Schiavoni}]{R2898}
+Rosa PD, Felber PA, Schiavoni V (2026) {Seeing Through EVM Bytecode
+  Obfuscation}. IEEE Access 14:25515--25536. \doi{10.1109/access.2026.3662238}
+
+\bibitem[{{SmartContractSecurity}(2024)}]{swcreg}
+{SmartContractSecurity} (2024) {SWC Registry: Smart Contract Weakness
+  Classification and test cases}. GitHub repository,
+  \url{https://github.com/SmartContractSecurity/SWC-registry}
+
+\bibitem[{Snopov and Golubinskiy(2024)}]{R1500}
+Snopov P, Golubinskiy A (2024) {Vulnerability Detection via Topological
+  Analysis of Attention Maps}. arXiv, \doi{10.48550/arxiv.2410.03470}
+
+\bibitem[{Spanò et~al(2026)Spanò, Ressi, Rossi, and Bugliesi}]{R2977}
+Spanò A, Ressi D, Rossi S, et~al (2026) {The Overlooked Role of False
+  Negatives in Reentrancy Detection}. In: IEEE/IFIP International Conference on
+  Dependable Systems and Networks - Supplemental Volume (DSN-S), pp 273--274,
+  \doi{10.1109/dsn-s70715.2026.00074}
+
+\bibitem[{{SunWeb3Sec}(2026)}]{defihacklabs}
+{SunWeb3Sec} (2026) {DeFiHackLabs: reproduce DeFi hacked incidents using
+  Foundry}. GitHub repository, \url{https://github.com/SunWeb3Sec/DeFiHackLabs}
+
+\bibitem[{Tanvir et~al(2026)Tanvir, Rifat, and Mamun-Or-Rashid}]{R2217}
+Tanvir I, Rifat KMS, Mamun-Or-Rashid M (2026) {A Leak-Free Dual-Stream Graph
+  and Sequence Fusion Framework for Smart Contract Vulnerability Detection}.
+  In: IEEE International Conference on Computing, Applications and Systems
+  (COMPAS), pp 1--6, \doi{10.1109/compas72317.2026.11834335}
+
+\bibitem[{Tidjon and Khomh(2022)}]{R0678}
+Tidjon LN, Khomh F (2022) {Reliable Malware Analysis and Detection using
+  Topology Data Analysis}. arXiv:2211.01535
+
+\bibitem[{Torres et~al(2019)Torres, Steichen, and State}]{honeybadger}
+Torres CF, Steichen M, State R (2019) {The Art of The Scam: Demystifying
+  Honeypots in Ethereum Smart Contracts}. In: 28th USENIX Security Symposium
+  (USENIX Security 19), pp 1591--1607
+
+\bibitem[{Tralie et~al(2018)Tralie, Saul, and Bar-On}]{ripserpy}
+Tralie C, Saul N, Bar-On R (2018) {Ripser.py: A Lean Persistent Homology
+  Library for Python}. Journal of Open Source Software 3(29):925.
+  \doi{10.21105/joss.00925}
+
+\bibitem[{Wang et~al(2026{\natexlab{a}})Wang, Zhou, Li, and Li}]{R2257}
+Wang G, Zhou J, Li B, et~al (2026{\natexlab{a}}) {A Survey of Smart Contract
+  Vulnerability Detection Based on Tree Representation}. Information
+  17(10):1013. \doi{10.3390/info17101013}
+
+\bibitem[{Wang et~al(2025)Wang, Chen, Xu, Wu, Shen, Xuan, and Yang}]{R2153}
+Wang J, Chen P, Xu X, et~al (2025) {TSGN: Transaction Subgraph Networks
+  Assisting Phishing Detection in Ethereum}. IEEE Transactions on Dependable
+  and Secure Computing 22(5):4861--4876. \doi{10.1109/tdsc.2025.3554215}
+
+\bibitem[{Wang et~al(2026{\natexlab{b}})Wang, Zhang, Sonde, and Sheng}]{R2575}
+Wang N, Zhang K, Sonde M, et~al (2026{\natexlab{b}}) {DMG: Dual-Stream multiple
+  instance learning network for hunting vulnerable smart contracts via adaptive
+  granularity fusion}. Automated Software Engineering 33(4):147.
+  \doi{10.1007/s10515-026-00687-w}
+
+\bibitem[{Wang et~al(2021)Wang, Song, Xu, Li, Wang, and Su}]{N0093}
+Wang W, Song J, Xu G, et~al (2021) {ContractWard: Automated Vulnerability
+  Detection Models for Ethereum Smart Contracts}. IEEE Transactions on Network
+  Science and Engineering 8(2):1133--1144. \doi{10.1109/tnse.2020.2968505}
+
+\bibitem[{Wu et~al(2021)Wu, Zhang, Wang, Lei, Lin, Qin, Zhang, and Mao}]{R0452}
+Wu H, Zhang Z, Wang S, et~al (2021) {Peculiar: Smart Contract Vulnerability
+  Detection Based on Crucial Data Flow Graph and Pre-training Techniques}. In:
+  2021 IEEE 32nd International Symposium on Software Reliability Engineering
+  (ISSRE), pp 378--389, \doi{10.1109/issre52982.2021.00047}
+
+\bibitem[{Wu et~al(2026{\natexlab{a}})Wu, Wang, Li, Wu, Fan, Jin, and
+  Liu}]{R2865}
+Wu H, Wang H, Li S, et~al (2026{\natexlab{a}}) {RPHunter: Unveiling Rug Pull
+  Schemes in Crypto Token via Code-and-Transaction Fusion Analysis}. IEEE
+  Transactions on Software Engineering 52(11):3350--3366.
+  \doi{10.1109/tse.2026.3716306}
+
+\bibitem[{Wu et~al(2020)Wu, Yuan, Lin, You, Chen, Chen, and Zheng}]{N0131}
+Wu J, Yuan Q, Lin D, et~al (2020) {Who Are the Phishers? Phishing Scam
+  Detection on Ethereum via Network Embedding}. IEEE Transactions on Systems,
+  Man, and Cybernetics: Systems 52(2):1156--1166.
+  \doi{10.1109/tsmc.2020.3016821}
+
+\bibitem[{Wu et~al(2026{\natexlab{b}})Wu, Yang, Jin, Mu, Qian, Zhou, Yu, and
+  Xuan}]{R3038}
+Wu J, Yang Y, Jin C, et~al (2026{\natexlab{b}}) {Unveiling Latent Information
+  in Transaction Hashes: Hypergraph Learning for Ethereum Ponzi Scheme
+  Detection}. In: Communications in Computer and Information Science, pp
+  60--73, \doi{10.1007/978-981-95-3477-7_5}
+
+\bibitem[{Xia et~al(2022)Xia, Liu, and Wu}]{R0668}
+Xia Y, Liu J, Wu J (2022) {Phishing Detection on Ethereum via Attributed
+  Ego-Graph Embedding}. IEEE Transactions on Circuits \& Systems II Express
+  Briefs 69(5):2538--2542. \doi{10.1109/tcsii.2022.3159594}
+
+\bibitem[{Yang et~al(2025{\natexlab{a}})Yang, Liu, Dai, Fang, Xie, and
+  Lu}]{R2491}
+Yang J, Liu S, Dai S, et~al (2025{\natexlab{a}}) {ByteEye: A smart contract
+  vulnerability detection framework at bytecode level with graph neural
+  networks}. Automated Software Engineering 33(1):24.
+  \doi{10.1007/s10515-025-00559-9}
+
+\bibitem[{Yang et~al(2025{\natexlab{b}})Yang, Wan, and Jianguo}]{R1809}
+Yang Y, Wan H, Jianguo Z (2025{\natexlab{b}}) {DyDoGNN: A Dynamic Graph Neural
+  Network with Dowker Persistent Homology for Link Prediction}. In:
+  International Conference on Artificial Intelligence, Internet and Digital
+  Economy (ICAID), pp 250--254, \doi{10.1109/icaid65275.2025.11034423}
+
+\bibitem[{Yao et~al(2026)Yao, Wu, Li, Sun, Yang, and Wu}]{N1229}
+Yao JX, Wu J, Li J, et~al (2026) {From Blockchains to Graphs: A Unified
+  Topological Perspective on Cryptocurrency Market Behavior}. ACM Transactions
+  on Knowledge Discovery from Data \doi{10.1145/3874198}
+
+\bibitem[{Ye et~al(2020)Ye, Ma, Lin, Sui, and Xue}]{R0244}
+Ye J, Ma M, Lin Y, et~al (2020) {Clairvoyance: cross-contract static analysis
+  for detecting practical reentrancy vulnerabilities in smart contracts}. In:
+  ACM/IEEE International Conference on Software Engineering: Companion
+  Proceedings (ICSE-Companion), pp 274--275, \doi{10.1145/3377812.3390908}
+
+\bibitem[{Ye et~al(2026{\natexlab{a}})Ye, Han, Tang, and Chen}]{R2694}
+Ye M, Han D, Tang M, et~al (2026{\natexlab{a}}) {HyperSeq-LLM: Evolving
+  hypergraph sequence learning with LLMs for phishing scam detection on
+  Ethereum}. Expert Systems with Applications 308:131101--131101.
+  \doi{10.1016/j.eswa.2026.131101}
+
+\bibitem[{Ye et~al(2026{\natexlab{b}})Ye, Han, Tang, Chen, Li, and
+  Castiglione}]{R2787}
+Ye M, Han D, Tang M, et~al (2026{\natexlab{b}}) {MVHGF: A multi-view hypergraph
+  fusion framework for detecting phishing scams on Ethereum}. Applied Soft
+  Computing 196:115071--115071. \doi{10.1016/j.asoc.2026.115071}
+
+\bibitem[{Yu et~al(2021)Yu, Jin, Xie, Shen, and Xuan}]{R0454}
+Yu S, Jin J, Xie Y, et~al (2021) {Ponzi Scheme Detection in Ethereum
+  Transaction Network}. In: Communications in Computer and Information Science,
+  pp 175--186, \doi{10.1007/978-981-16-7993-3_14}
+
+\bibitem[{Yuen et~al(2023)Yuen, Branco, Chew, Jourdan, Lim, and Wynter}]{N0341}
+Yuen Z, Branco P, Chew A, et~al (2023) {Are GNNs the Right Tool to Mine the
+  Blockchain? The Case of the Bitcoin Generator Scam}. In: IEEE International
+  Conference on Data Science and Advanced Analytics (DSAA), pp 1--11,
+  \doi{10.1109/dsaa60987.2023.10302516}
+
+\bibitem[{Zhang et~al(2024)Zhang, Sui, Sun, Ge, Zhou, and Susilo}]{N0604}
+Zhang J, Sui H, Sun X, et~al (2024) {GrabPhisher: Phishing Scams Detection in
+  Ethereum via Temporally Evolving GNNs}. IEEE Transactions on Services
+  Computing 17(6):3727--3741. \doi{10.1109/tsc.2024.3411449}
+
+\bibitem[{Zhang et~al(2025{\natexlab{a}})Zhang, Zheng, Nan, Ye, Ning, Zhang,
+  and Zhang}]{R2083}
+Zhang J, Zheng Z, Nan Y, et~al (2025{\natexlab{a}}) {Smartreco: Detecting
+  Read-Only Reentrancy via Fine-Grained Cross-DApp Analysis}. In: ACM/IEEE
+  International Conference on Software Engineering: Companion Proceedings
+  (ICSE-Companion), pp 2138--2150, \doi{10.1109/icse55347.2025.00057}
+
+\bibitem[{Zhang et~al(2025{\natexlab{b}})Zhang, Zhong, Wei, Huang, Huang, Wan,
+  Chen, and Wu}]{R2172}
+Zhang J, Zhong Y, Wei H, et~al (2025{\natexlab{b}}) {VulCrosser: Smart Contract
+  Vulnerability Detection Based on Complex Network Analysis in Interactive
+  Scenarios}. In: International Conference on Blockchain Technology and
+  Information Security (ICBCTIS), pp 1--8,
+  \doi{10.1109/icbctis66509.2025.11387622}
+
+\bibitem[{Zhang et~al(2023)Zhang, Zhang, Xu, and Lin}]{web3bugs}
+Zhang Z, Zhang B, Xu W, et~al (2023) {Demystifying Exploitable Bugs in Smart
+  Contracts}. In: 2023 IEEE/ACM 45th International Conference on Software
+  Engineering (ICSE), pp 615--627, \doi{10.1109/icse48619.2023.00061}
+
+\bibitem[{Zheng et~al(2024)Zheng, Su, Chen, Lo, Zhong, and Ye}]{dappscan}
+Zheng Z, Su J, Chen J, et~al (2024) {DAppSCAN: Building Large-Scale Datasets
+  for Smart Contract Weaknesses in DApp Projects}. IEEE Transactions on
+  Software Engineering 50(6):1360--1373. \doi{10.1109/tse.2024.3383422}
+
+\bibitem[{Zhou et~al(2026)Zhou, Wei, Qi, Wu, and Zhang}]{R3013}
+Zhou Y, Wei J, Qi Y, et~al (2026) {Towards Compositional Generalization in LLMs
+  for Smart Contract Security: A Case Study on Reentrancy Vulnerabilities}.
+  arXiv, \doi{10.48550/arxiv.2601.06914}
+
+\bibitem[{Zhuang et~al(2020)Zhuang, Liu, Qian, Liu, Wang, and He}]{R0301}
+Zhuang Y, Liu Z, Qian P, et~al (2020) {Smart Contract Vulnerability Detection
+  using Graph Neural Network}. In: Proceedings of the Twenty-Ninth
+  International Joint Conference on Artificial Intelligence, pp 3283--3290,
+  \doi{10.24963/ijcai.2020/454}
+
+\bibitem[{Zomorodian and Carlsson(2004)}]{zomorodian}
+Zomorodian A, Carlsson G (2004) {Computing Persistent Homology}. Discrete \&
+  Computational Geometry 33(2):249--274. \doi{10.1007/s00454-004-1146-y}
+
+\end{thebibliography}

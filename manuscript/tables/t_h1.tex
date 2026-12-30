@@ -1,0 +1,25 @@
+\begin{table}[t]\caption{Structural criteria as classifiers of reentrancy, with 95\% Wilson intervals}\label{tab:h1}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrr@{}}\toprule
+Criterion & Sensitivity & Specificity & Precision & Youden's $J$\\\midrule
+\multicolumn{5}{@{}l}{\emph{SmartBugs Curated} (31 reentrant of 140)}\\
+ \hspace{1em} $\beta_1>0$ & 0.90 [0.75, 0.97] & 0.09 [0.05, 0.16] & 0.22 & $-0.01$\\
+ \hspace{1em} Callback-extended CFG gains a loop & 1.00 [0.89, 1.00] & 0.22 [0.15, 0.31] & 0.27 & $+0.22$\\
+ \hspace{1em} Directed cycle & 0.06 [0.02, 0.21] & 0.49 [0.39, 0.58] & 0.03 & $-0.45$\\
+ \hspace{1em} External call on a directed cycle & 0.00 [0.00, 0.11] & 0.85 [0.77, 0.91] & 0.00 & $-0.15$\\
+ \hspace{1em} Storage write reachable after call & 1.00 [0.89, 1.00] & 0.76 [0.67, 0.83] & 0.54 & $+0.76$\\
+\multicolumn{5}{@{}l}{\emph{DAppSCAN, SWC-107} (83 reentrant of 600)}\\
+ \hspace{1em} $\beta_1>0$ & 1.00 [0.96, 1.00] & 0.01 [0.00, 0.02] & 0.14 & $+0.01$\\
+ \hspace{1em} Callback-extended CFG gains a loop & 0.84 [0.75, 0.91] & 0.43 [0.39, 0.48] & 0.19 & $+0.28$\\
+ \hspace{1em} Directed cycle & 0.84 [0.75, 0.91] & 0.19 [0.16, 0.23] & 0.14 & $+0.03$\\
+ \hspace{1em} External call on a directed cycle & 0.69 [0.58, 0.78] & 0.65 [0.61, 0.69] & 0.24 & $+0.33$\\
+ \hspace{1em} Storage write reachable after call & 0.65 [0.54, 0.74] & 0.79 [0.75, 0.82] & 0.33 & $+0.44$\\
+\multicolumn{5}{@{}l}{\emph{SmartBugs Wild, weak labels} (691 reentrant of 4,751)}\\
+ \hspace{1em} $\beta_1>0$ & 1.00 [0.99, 1.00] & 0.00 [0.00, 0.00] & 0.15 & $+0.00$\\
+ \hspace{1em} Callback-extended CFG gains a loop & 0.99 [0.98, 1.00] & 0.37 [0.36, 0.39] & 0.21 & $+0.36$\\
+ \hspace{1em} Directed cycle & 0.46 [0.42, 0.50] & 0.06 [0.05, 0.07] & 0.08 & $-0.48$\\
+ \hspace{1em} External call on a directed cycle & 0.27 [0.24, 0.31] & 0.88 [0.87, 0.89] & 0.28 & $+0.16$\\
+ \hspace{1em} Storage write reachable after call & 0.92 [0.90, 0.94] & 0.85 [0.84, 0.86] & 0.51 & $+0.77$\\
+\botrule\end{tabular*}
+\footnotetext{Weak labels: at least two analysis tools report reentrancy, against no tool. The last criterion is close to what those tools check, so its result on weak labels is circular.}
+\end{table}

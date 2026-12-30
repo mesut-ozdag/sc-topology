@@ -1,0 +1,13 @@
+\begin{table}[t]\caption{Duplication audit and structural profile of the compiled corpora}\label{tab:audit}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrrrr@{}}\toprule
+Dataset & Contracts & Unique & Clusters & Redun- & Shared & Median & Median & $\rho$\\ & & bytecode & & dant (\%) & (\%) & $|V|$ & $\beta_1$ &\\\midrule
+SmartBugs Curated & 140 & 119 & 100 & 28.6 & 20.0 & 36 & 3 & 0.74\\
+SolidiFI & 350 & 315 & 157 & 55.1 & 8.0 & 471 & 31 & 0.76\\
+HoneyBadger & 318 & 201 & 95 & 70.1 & 49.1 & 55 & 8 & 0.76\\
+Ponzi & 40 & 36 & 23 & 42.5 & 0.0 & 87 & 8.5 & 0.72\\
+DAppSCAN & 5{,}409 & 4{,}221 & 3{,}058 & 43.5 & 2.8 & 185 & 21 & 0.96\\
+SmartBugs Wild (sample) & 5{,}936 & 4{,}573 & 3{,}191 & 46.2 & 10.4 & 170 & 15 & 0.86\\
+\botrule\end{tabular*}
+\footnotetext{$\rho$: Spearman correlation of $\beta_1$ and $|V|$. Clusters are near-duplicate families (estimated Jaccard similarity of opcode 5-grams at least 0.85). Redundant: share of contracts that would be removed by keeping one per cluster. Shared: share of contracts whose cluster also occurs in another dataset.}
+\end{table}

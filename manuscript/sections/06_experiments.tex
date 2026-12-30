@@ -1,0 +1,57 @@
+\section{Controlled re-examination (RQ6)}\label{sec:exp}
+\subsection{Design}
+For every contract we compute four feature blocks. \textbf{S} is size: bytes, instructions, blocks and edges. \textbf{G} holds ordinary graph statistics such as density, degree moments, depth, clustering, largest strongly connected component, diameter and McCabe's number. \textbf{O} holds the relative frequencies of 38 opcodes. \textbf{T} holds 55 topological descriptors: count, sum, mean, maximum and entropy of persistence for extended persistence under three filtrations (depth from entry, log-degree, distance to the nearest external call), and for the geodesic Vietoris--Rips complex on at most 150 landmarks. We use GUDHI \citep{gudhi} and Ripser \citep{ripser,ripserpy}.
+
+At the interaction level we built the ego network of each contract over its first 14 days from Ethereum traces \citep{awsopen}. The cohort comprises 235 honeypots and 3{,}000 randomly drawn verified contracts deployed between January and July 2018. Block \textbf{V} describes value flow, and T is computed on the clique complex filtered by value, by call count and by degree.
+
+Models are random forests \citep{breiman} and regularised logistic regression on quantile-transformed features. We use five repetitions of stratified five-fold cross-validation in which groups never cross folds. Groups are near-duplicate families, audited projects (DAppSCAN), host contracts (SolidiFI), or deployers joined with code families (interaction level). For the code tasks without project groups, one contract per family is kept. Differences in area under the ROC curve (AUC) are tested with the corrected resampled $t$-test \citep{nadeau}, and $p$-values are Holm-adjusted over all contrasts.
+
+\subsection{Does homology identify reentrancy?}\label{sec:h1}
+The graph identity $\beta_1=|E|-|V|+\beta_0$ held for all simple undirected projections in the audit. Table~\ref{tab:h1} and Fig.~\ref{fig:beta1} show the consequence. The criterion $\beta_1>0$ is met by 91\% of SmartBugs Curated and by more than 99\% of all other corpora, so it is almost constant. Its Youden index for reentrancy is $-0.01$ on Curated and $+0.01$ on DAppSCAN. Three textbook reentrant contracts in Curated (\texttt{etherbank}, \texttt{etherstore}, \texttt{reentrancy\_simple}) have $\beta_1=0$, which contradicts necessity on the plain CFG.
+
+\input{tables/t_h1}
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig05_beta1.pdf}\caption{(a) First Betti number against number of basic blocks, with up to 1{,}500 contracts per corpus. (b) Youden's index of five structural criteria for reentrancy}\label{fig:beta1}\end{figure}
+
+Adding callback edges, our reading of an extended CFG, does better ($J=0.22$ and $0.28$). By Proposition~\ref{prop:callback} a cycle gain indicates a new within-component edge under the stated conditions. It does not establish the order of calls and updates. It finds every reentrant contract in Curated, and with them 85 of 109 contracts that are not labelled reentrant. As a ranking score, $\beta_1$ is no better than block count on DAppSCAN (AUC 0.71 against 0.75) and slightly better on Curated (0.66 against 0.61). The order-sensitive criterion, a storage write reachable after an external call, reaches $J=0.76$ and $0.44$. It is a standard idea in static analysis, not a topological invariant.
+
+Table~\ref{tab:pairs} isolates the reason. The reentrant and the repaired contract have the same number of blocks, edges and loops, and in fact isomorphic CFGs (Observation~\ref{obs:iso}). An unrelated summation loop raises $\beta_1$ from 3 to 9 in the later compiler version although the contract stays safe.
+
+\input{tables/t_pairs}
+
+We conclude that non-trivial first homology is neither necessary nor sufficient for a reentrancy \emph{label} under the two complexes tested. The manuscript that proposes the equivalence \citep{R2684} defines its own extended graph and distinguishes exposure from exploitability. If exposure is understood as ``an external call can hand over control'', the statement is compatible with Proposition~\ref{prop:callback}, subject to the conditions on the added edges.
+
+\subsection{How much of a topological descriptor is size?}
+We predicted each topological descriptor from size alone, and from size plus graph statistics, on one contract per near-duplicate family (Fig.~\ref{fig:redundancy}). Size explains almost all rank variation in $\beta_1$ (cross-validated $R^2=0.98$) and in the degree filtration (median 0.92), and most of it for depth (0.86) and Vietoris--Rips descriptors (0.81). With graph statistics added, medians reach at least 0.95 for these families. The filtration by distance to an external call is the exception, with medians of 0.34 and 0.48. It is the only family that is not largely a re-encoding of cheaper measurements, and it is the only one that uses the external-call annotation of a node.
+
+\begin{figure}[t]\centering\includegraphics[width=.86\linewidth]{fig06_redundancy.pdf}\caption{Share of each topological descriptor that can be predicted from size and from ordinary graph statistics}\label{fig:redundancy}\end{figure}
+
+\subsection{Incremental value for classification}
+Table~\ref{tab:incremental} and Fig.~\ref{fig:incremental} summarise nine tasks: seven at the code level and two at the interaction level. Three results stand out.
+
+\emph{Topology is not only size.} Adding T to size alone raises AUC in seven of nine tasks, by up to 0.21 with random forests. In six of them the increase is significant after correction for at least one classifier. The exceptions are the two DAppSCAN tasks, which have the most realistic labels and splits.
+
+\emph{Part of the gain survives ordinary graph statistics.} Over S+G, the increase is significant after correction for SolidiFI with logistic regression and for tool-labelled reentrancy on SmartBugs Wild with both models ($+0.086$ and $+0.094$). For size-matched honeypots the point estimates are positive ($+0.046$ and $+0.067$) but do not survive the correction. For both DAppSCAN tasks they are negative.
+
+\emph{No gain was detected beyond instruction-level or value-flow features.} Across the 18 contrasts for the two classifiers, differences range from $-0.022$ to $+0.005$. None reaches significance even before correction. Table~\ref{tab:incremental} shows the random forest estimates. The replication package also reports logistic regression. Where the baseline is strong and the sample large, the intervals are narrow. For the interaction network with random forests, for example, a gain above 0.01 is outside the interval. For Curated and DAppSCAN reentrancy the intervals are wide and leave the question open.
+
+The DAppSCAN result deserves a separate remark. Size alone gives an AUC of 0.777 for reentrancy with random forests, close to the 0.799 of the full baseline. Larger contracts are more likely to carry an audit finding, so a study on such data that omits a size baseline would credit its model with this effect.
+
+
+\input{tables/t_incremental}
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig07_incremental.pdf}\caption{Change in AUC when topological descriptors are added to a baseline, with corrected 95\% confidence intervals}\label{fig:incremental}\end{figure}
+
+\subsection{Which filtration carries the signal?}
+Table~\ref{tab:ablation} separates structure-only filtrations (depth, degree, Vietoris--Rips) from the call-distance filtration. On honeypots, the structure-only group adds nothing ($+0.004$), while the call-distance filtration adds $+0.049$ ($p=0.006$). On SolidiFI both add something ($+0.014$ and $+0.030$). When five plain call features are placed in the baseline, the further gain from the call-distance filtration is indistinguishable from zero on both. The filtration thus finds a real signal, but in these tasks the signal is about \emph{whether and how often} calls occur more than about where they sit. On Curated, a gain of $+0.064$ remains over the call features, with an interval far too wide to interpret (17 positives).
+
+\input{tables/t_ablation}
+
+\subsection{Effect of the evaluation protocol}
+Table~\ref{tab:leakage} compares grouped evaluation with a naive protocol that keeps duplicates and splits at random. Two situations must be kept apart.
+
+With the same observations in both protocols, the change measures sensitivity to the split. It can reflect both dependence between related contracts and differences across projects. On DAppSCAN, splitting by project instead of at random lowers the AUC of the opcode model from 0.85 to 0.73 and its F1 score from 0.49 to 0.13. The random split therefore gives a more optimistic estimate for this task than evaluation on held-out projects.
+
+Where near-duplicates are also collapsed, the loss mixes leakage with a smaller and harder set of positives at a fixed threshold of 0.5. For honeypots against Wild, F1 of the size, graph and topology model falls from 0.88 to 0.57 (318 honeypots become 95 families), for tool-labelled reentrancy on Wild from 0.76 to 0.40, and on Curated from 0.72 to 0.42 (31 positives become 17). AUC falls by about 0.10 in all three.
+
+The interaction task is of the first kind. AUC falls from 0.91 to 0.88 without value features and from 0.98 to 0.97 with them. The 235 honeypots of that cohort trace back to only 48 independent groups of deployers and code families. SolidiFI shows no loss, because the injected snippets repeat across all host contracts and grouping by host cannot remove them. This points to a limitation of the benchmark, not to robustness of the models.
+
+\input{tables/t_leakage}

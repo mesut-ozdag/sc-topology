@@ -1,0 +1,48 @@
+\section{Synthesis: taxonomy, checklist and research agenda}\label{sec:synthesis}
+\subsection{A taxonomy of topological expressibility}
+Table~\ref{tab:taxonomy} connects vulnerability classes with the graph object in which they become visible and with the kind of descriptor that could express them. We distinguish three levels. At level~0, the class has no structural signature in the graph, and topology cannot help. At level~1, a structural signature exists only relative to labelled nodes such as calls, storage writes or price reads, so a filtration must be anchored in these labels. At level~2, the class is a pattern of many accounts or contracts, and its shape may be informative without node labels. The assignment is a synthesis of the reviewed literature, the propositions in Sect.~\ref{sec:props} and our experiments. It is a proposal to be tested, not a measured result; the last column marks what has been tested here.
+
+\begin{table*}[t]\caption{Taxonomy of topological expressibility. ``Tested here'' refers to Sect.~\ref{sec:exp}}\label{tab:taxonomy}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}R{.17\textwidth}cR{.21\textwidth}R{.35\textwidth}R{.12\textwidth}@{}}\toprule
+Class & Level & Graph object & Candidate signature & Tested here\\\midrule
+Integer overflow & 0 & Data-flow graph & Missing guard on one operation; local, no loop or component & Pooled only\\
+Timestamp, weak randomness & 0--1 & Data-flow graph & Path from block attribute to branch or transfer & Pooled only\\
+Unchecked call & 1 & CFG with call labels & Call block without a dependent branch & Pooled only\\
+Access control & 1 & CFG, call graph & Sensitive write reachable without passing a caller check & No\\
+Reentrancy, single function & 1 & CFG with call and write labels & Write reachable \emph{after} call; order, not cycle & Yes\\
+Reentrancy, cross-contract or read-only & 1--2 & Cross-contract call graph, traces & Directed cycle across contracts while state is stale & No\\
+Price manipulation, flash loan & 2 & Token-flow and call graph within one transaction & Short cycle of value that returns to its origin; hyperedges of pools & No\\
+Honeypot & 1--2 & CFG and early interaction network & Small deployer-centred star with one-way value flow & Yes, both levels\\
+Ponzi & 2 & Transaction network & Tree-like inflow with redistribution to earlier payers & No\\
+Phishing, laundering, rug pull & 2 & Transaction network & Fan-in and fan-out, chains, higher-order motifs & No\\\botrule
+\end{tabular*}\end{table*}
+
+The practical reading is simple. \emph{Anchor the filtration in security semantics.} If a descriptor can be computed without knowing where the calls and writes are, Observation~\ref{obs:iso} shows that there are vulnerable and repaired contracts it cannot tell apart. If it is anchored, it should be compared with the plain counts of the anchoring instructions.
+
+\subsection{Reporting checklist}
+Table~\ref{tab:checklist} condenses the audit into ten items. Items 1--6 apply to any learning-based study in the field. Items 7--10 are specific to topological claims.
+
+\begin{table*}[t]\caption{Reporting checklist for topological and graph-based vulnerability studies}\label{tab:checklist}\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}rR{.33\textwidth}R{.57\textwidth}@{}}\toprule
+ & Item & Why\\\midrule
+1 & State the unit and how it was selected & Files contain several contracts; the wrong one may be analysed\\
+2 & Remove or group near-duplicates before splitting & 28--70\% of the contracts in the corpora examined here are redundant\\
+3 & Split by project, deployer or host contract & Families cross random folds\\
+4 & Check overlap with every external test set & Up to half of one corpus recurs in another\\
+5 & Give the origin of labels; treat tool output as weak & Agreement with tools is not vulnerability\\
+6 & Report a precision-sensitive metric with uncertainty & Positives are rare and corpora small\\
+7 & Report a size-only baseline & $\beta_1$ and feature counts track size\\
+8 & Report graph-statistic and opcode baselines & Separates topology from what cheap features already give\\
+9 & Name the filtration and what it is anchored in & The number of loops does not depend on it, the information does\\
+10 & Test on minimal pairs & Shows whether the model reacts to the defect or to its context\\\botrule
+\end{tabular*}\end{table*}
+
+\subsection{Research agenda}
+\begin{enumerate}
+\item \emph{Labelled complexes for code.} Observation~\ref{obs:iso} excludes unlabelled CFGs. Open options are filtrations on graphs whose edges encode order between calls and writes, and homology of typed data-flow graphs.
+\item \emph{Directed homology.} Path homology separates flow graphs that cyclomatic complexity does not \citep{huntsman}. Whether it helps on contract graphs with cross-contract callbacks is untested.
+\item \emph{Cross-contract and transaction-level complexes.} Read-only reentrancy and price manipulation are interaction phenomena. Hypergraph models have started to address flash loans \citep{R2634}. Choosing the lifting should be justified and diagnosed \citep{R2751}.
+\item \emph{Joint code and interaction graphs.} Only 19 studies combine both levels. Benchmarks with labels at both levels are missing.
+\item \emph{Benchmarks with families and fixes.} Datasets should ship family identifiers and pairs of vulnerable and repaired versions. The audit-based corpora \citep{dappscan,web3bugs} are the natural starting point.
+\item \emph{Robustness.} Bytecode obfuscation changes control flow without changing behaviour \citep{R2898}. Stability theorems bound the effect of perturbing the filtration values, not of rewriting the graph.
+\end{enumerate}
